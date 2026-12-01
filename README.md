@@ -8,6 +8,9 @@ Comparação de Modelos (Selecione 2 LLMs de sua preferência para comparação)
 
 <br>
 
+**Professor**: Fabio Rezende de Souza
+
+
 **Aluno:**
 
  
