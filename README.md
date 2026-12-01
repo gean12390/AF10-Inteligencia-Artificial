@@ -1,5 +1,5 @@
 # Atividade de Laboratório #10: Indo Além (HuggingFace)
-
+**Professor**: Fabio Rezende de Souza
 
 Comparação de Modelos (Selecione 2 LLMs de sua preferência para comparação)
 <br>
@@ -8,7 +8,6 @@ Comparação de Modelos (Selecione 2 LLMs de sua preferência para comparação)
 
 <br>
 
-**Professor**: Fabio Rezende de Souza
 
 
 **Aluno:**
