@@ -1,7 +1,7 @@
 # Atividade de Laboratório #10: Indo Além (HuggingFace)
 
 
-3) Comparação de Modelos (Selecione 2 LLMs de sua preferência para comparação)
+Comparação de Modelos (Selecione 2 LLMs de sua preferência para comparação)
 <br>
 
 **Fonte:** Chat GPT
