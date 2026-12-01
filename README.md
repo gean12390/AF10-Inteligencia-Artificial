@@ -4,7 +4,7 @@
 Comparação de Modelos (Selecione 2 LLMs de sua preferência para comparação)
 <br>
 
-**Fonte:** Chat GPT
+**Fonte:** Chat GPT, Gemini
 
 <br>
 
